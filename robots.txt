@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://web.xn--mesv5c37bkuu8ugd73a.com/sitemap.xml
